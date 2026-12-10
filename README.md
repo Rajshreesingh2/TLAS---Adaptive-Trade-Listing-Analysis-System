@@ -2,7 +2,6 @@
 
 An end-to-end product intelligence project built on Amazon Canada listings. It covers data cleaning, NLP, image classification, demand forecasting, recommendations, a RAG shopping assistant, a REST API and a dashboard.
 
-> **Project status:** a learning and portfolio prototype. Some parts use simulated data. See [Limitations](#limitations) before relying on any result.
 
 ## Features
 
@@ -163,3 +162,4 @@ The CNN training notebook is not included in this repository.
 
 **Rajshree Singh**, B.Tech Computer Science
 GitHub: [@Rajshreesingh2](https://github.com/Rajshreesingh2)
+live link https://atlas-adaptive-trade-listing-analysis-system-j99xfknhqtvyumsu3.streamlit.app/
